@@ -2,10 +2,10 @@
 ## 
 **2048**
 
-Daniel de Oliveira Vasconcelos
-Gabriela Aimée Guimarães
-Rafael Canêdo de Moraes Mereb
-Yuri Matheus Dias Pereira
+* Daniel de Oliveira Vasconcelos
+* Gabriela Aimée Guimarães
+* Rafael Canêdo de Moraes Mereb
+* Yuri Matheus Dias Pereira
 
 ## 1. Introdução
 A finalidade deste documento é coletar, analisar e definir necessidades e recursos do Projeto 2048. Ele se concentra nos recursos necessários aos envolvidos e aos usuários-alvo e nas razões que levam a essas necessidades. Os detalhes de como o 2048 satisfaz essas necessidades são descritos no caso de uso e nas especificações suplementares, assim como suas funcionalidades e detalhamento do escopo.
